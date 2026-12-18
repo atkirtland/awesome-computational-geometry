@@ -61,6 +61,7 @@ Applications of computational geometry include computer-aided design, robotics, 
 - [hull.js](https://github.com/AndriiHeonia/hull) - JavaScript library that builds the convex hull of a set of points.
 - [S2 Geometry Library](https://github.com/google/s2geometry) - A package for manipulating geometric shapes. Unlike many geometry libraries, S2 is primarily designed to work with spherical geometry, i.e., shapes drawn on a sphere rather than on a planar 2D map. This makes it especially suitable for working with geographic data.
 - [Computational Geometry Unity Library](https://github.com/Habrador/Computational-geometry) - A library of computational geometry algorithms for Unity.
+- - [The Missing Two](https://github.com/nazeeh111/The-Missing-Two) - Python code and exact certificates for spherical codes in seven dimensions, including 80 and 81 point constructions listed on spherical-codes.org and thresholds for adding points without losing the minimum angle.
 
 ## Conferences
 
